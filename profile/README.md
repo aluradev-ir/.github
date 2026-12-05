@@ -1,15 +1,19 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/profile/banner.svg" alt="AluraDev" width="100%" />
+<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/profile/banner.jpg" alt="AluraDev" width="100%" />
 
-[![Website](https://img.shields.io/badge/Website-AluraDev.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aluradev.ir)
-[![Telegram](https://img.shields.io/badge/Telegram-@AluraDev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AluraDev)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dYcDpt42sx)
-[![Instagram](https://img.shields.io/badge/Instagram-@aluradev.ir-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aluradev.ir)
+<br/>
+
+<a href="https://aluradev.ir"><img src="https://img.shields.io/badge/Website-aluradev.ir-E10600?logo=googlechrome&logoColor=white&style=for-the-badge&labelColor=0D0D0D&color=E10600" /></a>
+<a href="https://t.me/AluraDev"><img src="https://img.shields.io/badge/Telegram-@AluraDev-E10600?logo=telegram&logoColor=white&style=for-the-badge&labelColor=0D0D0D&color=E10600" /></a>
+<a href="https://discord.gg/dYcDpt42sx"><img src="https://img.shields.io/badge/Discord-Join-E10600?logo=discord&logoColor=white&style=for-the-badge&labelColor=0D0D0D&color=E10600" /></a>
+<a href="https://instagram.com/aluradev.ir"><img src="https://img.shields.io/badge/Instagram-@aluradev.ir-E10600?logo=instagram&logoColor=white&style=for-the-badge&labelColor=0D0D0D&color=E10600" /></a>
+
+### Web apps · Desktop tools · Security utilities
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/assets/divider.png" width="100%" height="4" />
 
 ## 👋 About us
 
@@ -27,28 +31,28 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 
 | Project | Description | Status |
 |---|---|---|
-| 🛡️ **[Alura Scanner](https://github.com/aluradev-ir/AluraScanner)** | Consent-first security analysis platform for FiveM & VMP roleplay communities: Manager & Checker desktop apps, central API, encrypted reports | 🟡 Active development |
-| 📋 **Alura ClientFlow** | WordPress plugin for agencies & freelancers to manage clients, projects, tasks and client portals | 🟡 In development |
+| 🛡️ **[Alura Scanner](https://github.com/aluradev-ir/AluraScanner)** | Consent-first security analysis platform for FiveM & VMP roleplay communities: Manager & Checker desktop apps, central API, encrypted reports | 🔴 Active development |
+| 📋 **Alura ClientFlow** | WordPress plugin for agencies & freelancers to manage clients, projects, tasks and client portals | 🔴 In development |
 
 ## 🧰 Tech stack
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-0D0D0D?logo=dotnet&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/.NET-0D0D0D?logo=dotnet&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/JavaScript-0D0D0D?logo=javascript&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/TypeScript-0D0D0D?logo=typescript&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/React-0D0D0D?logo=react&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/Next.js-0D0D0D?logo=nextdotjs&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/Node.js-0D0D0D?logo=nodedotjs&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/Python-0D0D0D?logo=python&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/PHP-0D0D0D?logo=php&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/Laravel-0D0D0D?logo=laravel&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/WordPress-0D0D0D?logo=wordpress&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/Lua-0D0D0D?logo=lua&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
+  <img src="https://img.shields.io/badge/Git-0D0D0D?logo=git&style=for-the-badge&color=0D0D0D&logoColor=FF2A2A" />
 </p>
 
----
+<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/assets/divider.png" width="100%" height="4" />
 
 <div dir="rtl" align="right">
 
@@ -71,9 +75,11 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/assets/divider.png" width="100%" height="4" />
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/assets/logo.png" width="90" alt="AluraDev logo" />
 
 **© AluraDev · [aluradev.ir](https://aluradev.ir) · [Telegram](https://t.me/AluraDev) · [Discord](https://discord.gg/dYcDpt42sx) · [Instagram](https://instagram.com/aluradev.ir)**
 
