@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/profile/banner.svg" alt="AluraDev" width="100%" />
+<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/profile/alura-banner.png" alt="AluraDev" width="100%" />
 
 [![Website](https://img.shields.io/badge/Website-AluraDev.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aluradev.ir)
 [![Telegram](https://img.shields.io/badge/Telegram-@AluraDev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AluraDev)
