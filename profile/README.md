@@ -1,8 +1,6 @@
 <div align="center">
 
-# AluraDev
-
-**We build web apps, desktop tools and security utilities.**
+<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/profile/banner.svg" alt="AluraDev" width="100%" />
 
 [![Website](https://img.shields.io/badge/Website-AluraDev.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aluradev.ir)
 [![Telegram](https://img.shields.io/badge/Telegram-@AluraDev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AluraDev)
@@ -24,6 +22,13 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 - 🖥️ **Desktop tools**: Windows utilities built with C# and .NET
 - 🛡️ **Security utilities**: scanners and detection tools
 - 🤖 **Automation and bots**: Telegram and Discord bots, scripts
+
+## 🚀 Our projects
+
+| Project | Description | Status |
+|---|---|---|
+| 🛡️ **[Alura Scanner](https://github.com/aluradev-ir/AluraScanner)** | Consent-first security analysis platform for FiveM & VMP roleplay communities: Manager & Checker desktop apps, central API, encrypted reports | 🟡 Active development |
+| 📋 **Alura ClientFlow** | WordPress plugin for agencies & freelancers to manage clients, projects, tasks and client portals | 🟡 In development |
 
 ## 🧰 Tech stack
 
@@ -50,6 +55,10 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 ## 🇮🇷 درباره‌ی ما
 
 **AluraDev** یک تیم برنامه‌نویسی ایرانی است. ایده‌ها را به محصول واقعی تبدیل می‌کنیم: از وب‌سایت و وب‌اپلیکیشن تا ابزارهای ویندوزی و سرویس‌های بک‌اند. کد تمیز، تحویل سریع و نرم‌افزاری که استفاده از آن ساده باشد برای ما مهم است.
+
+**پروژه‌های ما:**
+- 🛡️ [Alura Scanner](https://github.com/aluradev-ir/AluraScanner): پلتفرم تحلیل امنیتی مبتنی بر رضایت بازیکن برای سرورهای رول‌پلی FiveM و VMP
+- 📋 Alura ClientFlow: افزونه‌ی وردپرس برای مدیریت مشتریان، پروژه‌ها، وظایف و پنل کارفرما
 
 **خدمات ما:**
 - 🌐 طراحی و توسعه‌ی وب‌سایت، داشبورد و پنل مدیریت
