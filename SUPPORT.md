@@ -1,0 +1,23 @@
+# Support
+
+Need help with an AluraDev project? Here's where to go:
+
+| You want to… | Go to |
+|---|---|
+| Report a bug | Open an issue with the **Bug report** template |
+| Request a feature | Open an issue with the **Feature request** template |
+| Ask a question | Open an issue with the **Question** template |
+| Report a security problem | See our [Security Policy](SECURITY.md) |
+| Order a project or work with us | [aluradev.ir](https://aluradev.ir) |
+
+Before asking, please check the project's README and existing issues; your answer may already be there.
+
+---
+
+<div dir="rtl" align="right">
+
+## پشتیبانی (فارسی)
+
+برای گزارش باگ، پیشنهاد قابلیت یا پرسیدن سؤال، در ریپوی مربوطه یک Issue با قالب مناسب باز کنید. برای سفارش پروژه و همکاری به [aluradev.ir](https://aluradev.ir) مراجعه کنید.
+
+</div>

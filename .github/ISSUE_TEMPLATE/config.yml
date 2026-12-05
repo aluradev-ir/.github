@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 AluraDev website
+    url: https://aluradev.ir
+    about: Order a project or get in touch with the team.
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/aluradev-ir/.github/blob/main/SECURITY.md
+    about: Please report security issues privately, not as public issues.

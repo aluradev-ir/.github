@@ -1,0 +1,7 @@
+{
+  "name": "AluraDev Python CI",
+  "description": "Install dependencies and run pytest on every push and pull request.",
+  "iconName": "python",
+  "categories": ["Python"],
+  "filePatterns": ["requirements.txt$", "pyproject.toml$"]
+}
