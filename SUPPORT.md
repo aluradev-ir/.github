@@ -10,6 +10,7 @@ Need help with an AluraDev project? Here's where to go:
 | Report a security problem | See our [Security Policy](SECURITY.md) |
 | Order a project or work with us | [aluradev.ir](https://aluradev.ir) |
 | Chat with the team | Telegram [@AluraDev](https://t.me/AluraDev) |
+| Join the community | Discord [server](https://discord.gg/dYcDpt42sx) |
 | Follow our work | Instagram [@aluradev.ir](https://instagram.com/aluradev.ir) |
 
 Before asking, please check the project's README and existing issues; your answer may already be there.
@@ -20,6 +21,6 @@ Before asking, please check the project's README and existing issues; your answe
 
 ## پشتیبانی (فارسی)
 
-برای گزارش باگ، پیشنهاد قابلیت یا پرسیدن سؤال، در ریپوی مربوطه یک Issue با قالب مناسب باز کنید. برای سفارش پروژه و همکاری به [aluradev.ir](https://aluradev.ir) مراجعه کنید یا در [تلگرام](https://t.me/AluraDev) پیام دهید. کارهای ما را در [اینستاگرام](https://instagram.com/aluradev.ir) دنبال کنید.
+برای گزارش باگ، پیشنهاد قابلیت یا پرسیدن سؤال، در ریپوی مربوطه یک Issue با قالب مناسب باز کنید. برای سفارش پروژه و همکاری به [aluradev.ir](https://aluradev.ir) مراجعه کنید یا در [تلگرام](https://t.me/AluraDev) پیام دهید یا به [سرور دیسکورد](https://discord.gg/dYcDpt42sx) ما بپیوندید. کارهای ما را در [اینستاگرام](https://instagram.com/aluradev.ir) دنبال کنید.
 
 </div>

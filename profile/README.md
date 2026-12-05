@@ -6,6 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-AluraDev.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aluradev.ir)
 [![Telegram](https://img.shields.io/badge/Telegram-@AluraDev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AluraDev)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dYcDpt42sx)
 [![Instagram](https://img.shields.io/badge/Instagram-@aluradev.ir-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aluradev.ir)
 
 </div>
@@ -57,7 +58,7 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 - 🛡️ ابزارهای امنیتی و اسکنر
 - 🤖 ربات تلگرام و دیسکورد و اتوماسیون
 
-📩 برای سفارش پروژه و همکاری، از طریق [وب‌سایت](https://aluradev.ir)، [تلگرام](https://t.me/AluraDev) یا [اینستاگرام](https://instagram.com/aluradev.ir) با ما در ارتباط باشید.
+📩 برای سفارش پروژه و همکاری، از طریق [وب‌سایت](https://aluradev.ir)، [تلگرام](https://t.me/AluraDev)، [دیسکورد](https://discord.gg/dYcDpt42sx) یا [اینستاگرام](https://instagram.com/aluradev.ir) با ما در ارتباط باشید.
 
 </div>
 
@@ -65,6 +66,6 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 
 <div align="center">
 
-**© AluraDev · [aluradev.ir](https://aluradev.ir) · [Telegram](https://t.me/AluraDev) · [Instagram](https://instagram.com/aluradev.ir)**
+**© AluraDev · [aluradev.ir](https://aluradev.ir) · [Telegram](https://t.me/AluraDev) · [Discord](https://discord.gg/dYcDpt42sx) · [Instagram](https://instagram.com/aluradev.ir)**
 
 </div>

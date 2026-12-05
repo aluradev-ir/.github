@@ -6,6 +6,9 @@ contact_links:
   - name: 💬 Telegram
     url: https://t.me/AluraDev
     about: Chat with the AluraDev team.
+  - name: 🎮 Discord
+    url: https://discord.gg/dYcDpt42sx
+    about: Join the AluraDev community on Discord.
   - name: 🔒 Report a security vulnerability
     url: https://github.com/aluradev-ir/.github/blob/main/SECURITY.md
     about: Please report security issues privately, not as public issues.
